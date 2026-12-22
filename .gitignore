@@ -1,0 +1,24 @@
+# Generated EasyFace packages and build outputs
+output/
+output_fixed/
+build/
+dist/
+*.face
+*.info
+*.zip
+# Never commit recordings or device diagnostic archives
+*.opus
+*.ogg
+*.wav
+*.mp3
+*.m4a
+*.tar
+*.tar.gz
+*.gz
+*.log
+log/
+offlinelog/
+flag.bin
+# Local tooling
+.DS_Store
+Thumbs.db
